@@ -17,13 +17,13 @@ pnpm add @ahsoka/ordinal
 **ESM**
 
 ```js
-import { ordinal, ordinalSuffix } from 'toOrdinal';
+import { ordinal, ordinalSuffix } from '@ahsoka/ordinal';
 ```
 
 **CJS**
 
 ```js
-const { ordinal, ordinalSuffix } = require('toOrdinal');
+const { ordinal, ordinalSuffix } = require('@ahsoka/ordinal');
 ```
 
 **Example**
