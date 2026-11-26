@@ -1,4 +1,4 @@
-# toOrdinal
+# ordinal
 
 # Install
 
