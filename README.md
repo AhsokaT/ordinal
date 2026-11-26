@@ -44,5 +44,5 @@ console.log(toOrdinal(1, (s) => s.toUpperCase())); // 1ST;
 **Example**
 
 ```js
-console.log(toOrdinalSuffix(1) // st;
+console.log(toOrdinalSuffix(1)) // st;
 ```
