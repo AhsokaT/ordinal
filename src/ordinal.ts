@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { toOrdinalSuffix } from './toOrdinalSuffix.js';
+import { ordinalSuffix } from './ordinalSuffix.js';
 
 /**
  *
@@ -7,7 +7,7 @@ import { toOrdinalSuffix } from './toOrdinalSuffix.js';
  * @param transform A transform function to change the suffix
  * @returns The ordinal representation of the number
  */
-export function toOrdinal(n: number, transform?: (s: string) => string) {
+export function ordinal(n: number, transform?: (s: string) => string) {
     assert(
         typeof n === 'number',
         TypeError(
@@ -15,5 +15,5 @@ export function toOrdinal(n: number, transform?: (s: string) => string) {
         ),
     );
 
-    return n + toOrdinalSuffix(n, transform);
+    return n + ordinalSuffix(n, transform);
 }

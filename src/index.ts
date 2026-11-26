@@ -1,2 +1,2 @@
-export * from './toOrdinal.js';
-export * from './toOrdinalSuffix.js';
+export * from './ordinal.js';
+export * from './ordinalSuffix.js';

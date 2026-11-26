@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
  * @param transform A transform function to change the suffix
  * @returns The ordinal suffix of the number
  */
-export function toOrdinalSuffix(n: number, transform?: (s: string) => string) {
+export function ordinalSuffix(n: number, transform?: (s: string) => string) {
     assert(
         typeof n === 'number',
         TypeError(
