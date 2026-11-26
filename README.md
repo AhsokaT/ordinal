@@ -3,13 +3,13 @@
 # Install
 
 ```
-npm install toOrdinal
+npm i @ahsoka/ordinal
 ```
 
 or for pnpm
 
 ```
-pnpm add toOrdinal
+pnpm add @ahsoka/ordinal
 ```
 
 # Usage
@@ -17,32 +17,32 @@ pnpm add toOrdinal
 **ESM**
 
 ```js
-import { toOrdinal, toOrdinalSuffix } from 'toOrdinal';
+import { ordinal, ordinalSuffix } from 'toOrdinal';
 ```
 
 **CJS**
 
 ```js
-const { toOrdinal, toOrdinalSuffix } = require('toOrdinal');
+const { ordinal, ordinalSuffix } = require('toOrdinal');
 ```
 
 **Example**
 
 ```js
-console.log(toOrdinal(1)); // 1st
-console.log(toOrdinal(2)); // 2nd
-console.log(toOrdinal(3)); // 3rd
-console.log(toOrdinal(4)); // 4th
+console.log(ordinal(1)); // 1st
+console.log(ordinal(2)); // 2nd
+console.log(ordinal(3)); // 3rd
+console.log(ordinal(4)); // 4th
 ```
 
 **Example**
 
 ```js
-console.log(toOrdinal(1, (s) => s.toUpperCase())); // 1ST;
+console.log(ordinal(1, (s) => s.toUpperCase())); // 1ST;
 ```
 
 **Example**
 
 ```js
-console.log(toOrdinalSuffix(1)) // st;
+console.log(ordinalSuffix(1)); // st;
 ```
