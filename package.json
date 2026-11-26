@@ -1,6 +1,6 @@
 {
     "name": "@ahsoka/ordinal",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "Functions to turn numbers into their ordinal version",
     "main": "dist/esm/index.mjs",
     "scripts": {
