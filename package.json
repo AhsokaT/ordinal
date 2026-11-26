@@ -1,0 +1,50 @@
+{
+    "name": "toOrdinal",
+    "version": "0.1.0",
+    "description": "Functions to turn numbers into their ordinal version",
+    "main": "dist/esm/index.mjs",
+    "scripts": {
+        "build": "tsdown"
+    },
+    "exports": {
+        ".": {
+            "import": {
+                "types": "./dist/esm/index.d.mts",
+                "default": "./dist/esm/index.mjs"
+            },
+            "require": {
+                "types": "./dist/cjs/index.d.cts",
+                "default": "./dist/cjs/index.cjs"
+            }
+        }
+    },
+    "keywords": [
+        "ordinal",
+        "1st",
+        "2nd",
+        "3rd",
+        "4th"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/AhsokaT/toOrdinal.git"
+    },
+    "bugs": {
+        "url": "https://github.com/AhsokaT/toOrdinal/issues"
+    },
+    "author": "Patrick Lynch",
+    "license": "MIT",
+    "devEngines": {
+        "packageManager": {
+            "name": "pnpm",
+            "version": "^11.17.0",
+            "onFail": "download"
+        }
+    },
+    "type": "module",
+    "devDependencies": {
+        "@types/node": "^26.6.7",
+        "tsdown": "^0.23.7",
+        "typescript": "^7.0.2"
+    }
+}

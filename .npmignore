@@ -1,0 +1,13 @@
+# Source and build config (only dist/ gets published)
+src/
+tsconfig.json
+tsdown.config.ts
+
+# Lockfile and git files
+pnpm-lock.yaml
+.gitignore
+
+# Misc
+*.tsbuildinfo
+.vscode/
+.env*
